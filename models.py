@@ -16,3 +16,4 @@ class Order(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
     notes = models.TextField(blank=True)
+    tracking_number = models.CharField(max_length=100, blank=True)
